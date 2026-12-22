@@ -1951,5 +1951,6 @@ const mangaHistoryData = [
   { date1: "22-Dec-26 3:45:53 AM", date2: "22-Dec-26 3:45:53 AM", chapters: 40242 },
   { date1: "22-Dec-26 4:01:12 AM", date2: "22-Dec-26 4:01:12 AM", chapters: 40246 },
   { date1: "22-Dec-26 4:15:49 AM", date2: "22-Dec-26 4:15:49 AM", chapters: 40251 },
-  { date1: "22-Dec-26 4:31:00 AM", date2: "22-Dec-26 4:46:03 AM", chapters: 40254 }
+  { date1: "22-Dec-26 4:31:00 AM", date2: "22-Dec-26 4:46:03 AM", chapters: 40254 },
+  { date1: "22-Dec-26 5:01:13 AM", date2: "22-Dec-26 5:01:13 AM", chapters: 40256 }
 ];
