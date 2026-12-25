@@ -1,10 +1,10 @@
 {
   "ok": true,
   "provider": "mangabaka",
-  "lastRun": "2026-12-25T04:01:13.234Z",
-  "lastSuccess": "2026-12-25T04:01:13.233Z",
+  "lastRun": "2026-12-25T04:15:52.000Z",
+  "lastSuccess": "2026-12-25T04:15:52.000Z",
   "error": null,
   "hint": null,
   "note": null,
-  "chapters": 40429
+  "chapters": 40433
 }
