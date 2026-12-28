@@ -2020,5 +2020,5 @@ const mangaHistoryData = [
   { date1: "28-Dec-26 3:15:55 PM", date2: "28-Dec-26 3:15:55 PM", chapters: 40692 },
   { date1: "28-Dec-26 3:31:12 PM", date2: "28-Dec-26 3:31:12 PM", chapters: 40695 },
   { date1: "28-Dec-26 3:45:49 PM", date2: "28-Dec-26 3:45:49 PM", chapters: 40697 },
-  { date1: "28-Dec-26 4:01:23 PM", date2: "28-Dec-26 5:01:22 PM", chapters: 40700 }
+  { date1: "28-Dec-26 4:01:23 PM", date2: "28-Dec-26 5:15:52 PM", chapters: 40700 }
 ];
